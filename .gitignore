@@ -10,3 +10,4 @@
 
 *.log
 config/db.php
+config.php
